@@ -7,4 +7,4 @@ jobs:
       runs-on: ubuntu-latest
       steps:
         - name: Muestra mensaje hola mundo    
-          run echo "Hola Mundo, Marcos"
+          run echo "hola mundo, Marcos"
